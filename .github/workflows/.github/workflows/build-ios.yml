@@ -1,0 +1,20 @@
+name: Build PhoneXR iOS
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+
+    steps:
+      - name: Baixar projeto
+        uses: actions/checkout@v4
+
+      - name: Ver CMake
+        run: cmake --version
+
+      - name: Ver pasta iOS
+        run: |
+          ls
+          ls PhoneXR-iOS
